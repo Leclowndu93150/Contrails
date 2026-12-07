@@ -1,0 +1,5 @@
+- Airliners cross the overworld sky at cruising altitude, leaving contrails that billow, spread and drift as they age
+- Detailed aircraft with one to four engines, navigation lights and strobes
+- Contrails take on the colour of the sky at sunrise and sunset and fade into the horizon haze
+- Fast elytra flights leave wingtip trails that follow the wings, tinted by coloured elytras and capes
+- Fully configurable with YACL

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.leclowndu93150.contrails.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "EntityRenderDispatcherAccessor",
+    "RenderTypeInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
